@@ -1,0 +1,14 @@
+phylum,count,mean,median,std
+Actinomycetota,74,1.0,1.0,0.0
+Bacillota,271,1.066420664206642,1.0,0.32662373892702334
+Campylobacterota,33,1.0,1.0,0.0
+Chrysiogenota,4,1.0,1.0,0.0
+Cyanobacteriota,391,1.5728900255754477,1.0,0.9387288654059863
+Deferribacterota,8,1.0,1.0,0.0
+Methanobacteriota,2,1.0,1.0,0.0
+Myxococcota,16,1.0,1.0,0.0
+Nitrospirota,5,1.0,1.0,0.0
+Planctomycetota,3,1.0,1.0,0.0
+Pseudomonadota,3351,1.0402864816472694,1.0,0.20264027754341252
+Thermodesulfobacteriota,2,1.0,1.0,0.0
+Verrucomicrobiota,9,1.0,1.0,0.0

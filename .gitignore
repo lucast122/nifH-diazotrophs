@@ -1,0 +1,20 @@
+# ---- large downloaded data (regenerable; not version-controlled) ----
+genomes/                      # 5,678 downloaded proteomes + GFFs (~30 GB)
+refs/TIGRFAMs_15.0_HMM.LIB*   # TIGRFAM 15.0 library (~667 MB)
+refs/taxdump*                 # NCBI taxonomy dump
+refs/assembly_summary_refseq.txt
+refs/nifH_dada2_v2.0.5.fasta
+refs/nifH_dada2_phylum_v2.0.5.csv
+refs/bin/                     # NCBI datasets/dataformat binaries
+refs/*.dmnd                   # DIAMOND databases (rebuilt by scripts)
+
+# ---- temp / regenerable intermediates ----
+work/*.zip                    # leftover download batches
+work/dl_batch_*/
+work/retry_*/
+work/hmm/                     # per-genome hmmsearch tables (~90 MB, regenerable)
+logs/
+
+# ---- python ----
+__pycache__/
+*.pyc
