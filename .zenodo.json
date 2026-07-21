@@ -1,0 +1,26 @@
+{
+  "title": "nifH gene copy number in diazotroph genomes",
+  "description": "A genome-based quantification of nifH gene copy number per diazotroph genome, testing the assumption that nifH gene abundance can be equated with diazotroph cell abundance. Across 4,180 confirmed diazotroph genomes (NCBI RefSeq, one per species; Dos Santos et al. 2012 nifHDK+nifENB criterion) the mean is 1.09 canonical nifH copies per genome (median 1; 93.4% single-copy), with elevated copy number in heterocystous Cyanobacteria (mean 1.57).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "nifH",
+    "nitrogen fixation",
+    "diazotroph",
+    "nitrogenase",
+    "gene copy number",
+    "comparative genomics"
+  ],
+  "creators": [
+    { "name": "Withanage, Nipuna" },
+    { "name": "Rodriguez, Judith" },
+    { "name": "Barochia, Dhwani" },
+    { "name": "Shi, Lingling" },
+    { "name": "Lucas, Timo Niklas" },
+    { "name": "Knott, Mathilde" },
+    { "name": "Stracke, Silke" },
+    { "name": "Ahmed, Mutez A." },
+    { "name": "Dippold, Michaela A." }
+  ]
+}

@@ -1,5 +1,9 @@
 # nifH gene copy number in diazotroph genomes
 
+<!-- After minting on Zenodo, add the concept-DOI badge here, e.g.:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+-->
+
 A genome-based quantification of how many **nifH** gene copies a typical diazotroph
 genome carries, to test the common assumption in the literature that nifH gene abundance
 can be equated with diazotroph cell abundance (i.e. ~1 nifH copy per genome).
@@ -77,6 +81,12 @@ are live and continuously updated, so exact genome counts may drift over time.
 
 HMMER 3.3 · DIAMOND 2.2.1 · NCBI Datasets CLI 18.33.1 · Python 3.12.9
 (pandas 3.0.0, Biopython 1.85, matplotlib).
+
+## Citation
+
+Withanage N, Rodriguez J, Barochia D, Shi L, Lucas TN, Knott M, Stracke S, Ahmed MA,
+Dippold MA. *nifH gene copy number in diazotroph genomes.* 2026.
+https://github.com/lucast122/nifH-diazotrophs (see `CITATION.cff`; DOI via Zenodo).
 
 ## References
 
