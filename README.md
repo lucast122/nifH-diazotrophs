@@ -84,9 +84,7 @@ HMMER 3.3 · DIAMOND 2.2.1 · NCBI Datasets CLI 18.33.1 · Python 3.12.9
 
 ## Citation
 
-Withanage N, Rodriguez J, Barochia D, Shi L, Lucas TN, Knott M, Stracke S, Ahmed MA,
-Dippold MA. *nifH gene copy number in diazotroph genomes.* 2026.
-https://github.com/lucast122/nifH-diazotrophs (see `CITATION.cff`; DOI via Zenodo).
+Nipuna Withanage, Judith Rodríguez-Lorenzo, Dhwani Barochia, Lingling Shi, Timo N Lucas, Mathilde Knott, Silke Stracke, Mutez A Ahmed, Michaela A Dippold, Quantitative PCR of aerial root mucilage links nifH gene abundance to inferred atmospheric nitrogen acquisition in maize, Journal of Experimental Botany, 2026;, erag616, https://doi.org/10.1093/jxb/erag616
 
 ## References
 
